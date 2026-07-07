@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Math Quiz Application</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <h1>🧮 Welcome To Math Quiz</h1>
+
+        </div>
+
+        <div class="form">
+
+            <label>Name</label>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+            >
+
+            <label>Level</label>
+
+            <select id="level">
+
+                <option>Easy</option>
+
+                <option>Medium</option>
+
+                <option>Hard</option>
+
+            </select>
+
+            <button id="startBtn">
+
+                🚀 Start Quiz
+
+            </button>
+
+        </div>
+
+        <div class="status">
+
+            <h2 id="score">
+
+                Score : 0/0
+
+            </h2>
+
+            <h2 id="timer">
+
+                Time Left : 5:00
+
+            </h2>
+
+        </div>
+
+        <div class="questionBox">
+
+            <h2 id="question">
+
+                Press Start Quiz
+
+            </h2>
+
+        </div>
+
+        <div class="answer">
+
+            <input
+                type="number"
+                id="answer"
+                placeholder="Enter Answer"
+            >
+
+            <button id="submitBtn">
+
+                Submit
+
+            </button>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="historyBtn">
+
+                📊 View History
+
+            </button>
+
+            <button id="restartBtn">
+
+                🔄 Restart Quiz
+
+            </button>
+
+        </div>
+
+        <div id="result">
+            <h2>📊 Quiz History</h2>
+
+<table id="historyTable" border="1" width="100%">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Level</th>
+            <th>Score</th>
+            <th>Total</th>
+        </tr>
+    </thead>
+
+    <tbody id="historyBody">
+    </tbody>
+</table>
+
+        </div>
+
+    </div>
+
+    
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

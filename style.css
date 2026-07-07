@@ -1,0 +1,219 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#eef2f3;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    min-height:100vh;
+    padding:30px;
+
+}
+
+.container{
+
+    width:650px;
+    background:#eef2f3;
+
+}
+
+.header{
+
+    background:#4CAF50;
+    color:white;
+    text-align:center;
+    padding:18px;
+    border-radius:10px;
+
+}
+
+.header h1{
+
+    font-size:32px;
+
+}
+
+.form{
+
+    margin-top:25px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+
+}
+
+.form label{
+
+    font-size:18px;
+    font-weight:bold;
+
+}
+
+.form input,
+.form select{
+
+    padding:12px;
+    font-size:18px;
+    border:1px solid #ccc;
+    border-radius:6px;
+
+}
+
+#startBtn{
+
+    margin-top:10px;
+    padding:14px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:bold;
+
+}
+
+#startBtn:hover{
+
+    background:#0062cc;
+
+}
+
+.status{
+
+    display:flex;
+    justify-content:space-between;
+    margin-top:25px;
+
+}
+
+#score{
+
+    color:black;
+
+}
+
+#timer{
+
+    color:red;
+
+}
+
+.questionBox{
+
+    background:white;
+    border:2px solid #ccc;
+    border-radius:8px;
+    margin-top:25px;
+    padding:40px;
+    text-align:center;
+    min-height:160px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.questionBox h2{
+
+    font-size:30px;
+
+}
+
+.answer{
+
+    display:flex;
+    gap:10px;
+    margin-top:25px;
+
+}
+
+.answer input{
+
+    flex:1;
+    padding:12px;
+    font-size:20px;
+    border-radius:6px;
+    border:1px solid #ccc;
+
+}
+
+#submitBtn{
+
+    width:160px;
+    background:#28a745;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:bold;
+
+}
+
+#submitBtn:hover{
+
+    background:#218838;
+
+}
+
+.buttons{
+
+    display:flex;
+    justify-content:space-between;
+    margin-top:25px;
+
+}
+
+#historyBtn{
+
+    width:48%;
+    padding:12px;
+    background:#6f42c1;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:18px;
+
+}
+
+#restartBtn{
+
+    width:48%;
+    padding:12px;
+    background:#dc3545;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:18px;
+
+}
+
+#historyBtn:hover{
+
+    background:#5a32a3;
+
+}
+
+#restartBtn:hover{
+
+    background:#c82333;
+
+}
+
+#result{
+
+    margin-top:25px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+
+}
